@@ -132,4 +132,13 @@ export interface Messages {
     noteBefore: string
     source: string
   }
+  cyberEgg: {
+    hintTitle: string
+    hint: string
+    kicker: string
+    title: string
+    line: string
+    tag: string
+    close: string
+  }
 }

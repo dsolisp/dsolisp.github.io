@@ -1642,3 +1642,136 @@ a:hover {
   color: var(--text-muted);
   font-weight: 600;
 }
+
+.footer-note-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem 0.85rem;
+}
+
+.footer-note-row .footer-note {
+  margin: 0;
+}
+
+/* Night City easter egg — Konami / "samurai" */
+.cyber-egg-hint {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  opacity: 0.55;
+}
+
+.cyber-egg-hint:hover,
+.cyber-egg-hint[aria-expanded='true'] {
+  color: var(--accent);
+  opacity: 1;
+}
+
+.cyber-egg-tip {
+  display: block;
+  margin: 0.45rem 0 0;
+  color: var(--accent);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+
+.cyber-egg {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: rgba(5, 5, 5, 0.82);
+  backdrop-filter: blur(6px);
+  animation: rise-in 0.35s var(--ease) both;
+}
+
+.cyber-egg-panel {
+  width: min(100%, 32rem);
+  padding: 1.6rem 1.5rem 1.4rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border));
+  border-radius: var(--radius);
+  background: var(--panel-strong);
+  box-shadow: var(--shadow);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+}
+
+.cyber-egg-kicker {
+  margin: 0 0 0.55rem;
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.cyber-egg-title {
+  margin: 0 0 0.55rem;
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.cyber-egg-title::after {
+  display: none;
+}
+
+.cyber-egg-line {
+  margin: 0 0 1rem;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+.cyber-egg-cli {
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--bg) 40%, #0a0a0c);
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--text);
+  overflow: auto;
+}
+
+.cyber-egg-cli code {
+  font-family: inherit;
+  white-space: pre-wrap;
+}
+
+.cyber-egg-tag {
+  margin: 0 0 1.15rem;
+  font-family: var(--display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.cyber-egg-close {
+  width: 100%;
+}
+
+[data-theme='light'] .cyber-egg {
+  background: rgba(16, 21, 29, 0.55);
+}
+
+[data-theme='light'] .cyber-egg-cli {
+  background: color-mix(in srgb, #ffffff 88%, #d7e0ea);
+}
