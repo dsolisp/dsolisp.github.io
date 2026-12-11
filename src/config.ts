@@ -115,6 +115,13 @@ export const gavelSpotlight = {
   },
 }
 
+export const suitrunSpotlight = {
+  name: 'Suitrun',
+  repoUrl: 'https://github.com/dsolisp/suitrun',
+  codespacesUrl: 'https://codespaces.new/dsolisp/suitrun',
+  tags: ['Rust', 'React', 'OpenAPI', 'Docker', 'Postgres'],
+}
+
 export const archParallel = ['Cypress', 'Playwright', 'Java Selenium', 'Python Selenium'] as const
 
 export const archTech: Record<string, string[]> = {

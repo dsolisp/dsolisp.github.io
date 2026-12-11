@@ -9,9 +9,13 @@ const es: Messages = {
     menu: 'Menú',
     ciLab: 'CI Lab',
     gavel: 'Gavel',
+    suitrun: 'Suitrun',
     projects: 'Proyectos',
     about: 'Acerca de',
     architecture: 'Arquitectura',
+    resume: 'CV',
+    linkedin: 'LinkedIn',
+    actionsAria: 'Contacto y CV',
   },
   theme: {
     toDark: 'Oscuro',
@@ -75,6 +79,23 @@ const es: Messages = {
     bailiffSummary:
       'Repositorio hermano planeado para el flujo QA alrededor del código de pruebas: exploración manual, escritura de casos, troubleshooting en el browser, orquestación de CI, bugs, tickets, ambientes y credenciales. Frontera clara: lo que vive dentro del codebase de tests es de Gavel; lo demás es de Bailiff. Gavel juzga el código de pruebas; Bailiff opera el entorno donde se ejecuta.',
     bailiffDoc: 'Documento de arquitectura →',
+  },
+  suitrun: {
+    title: 'Suitrun',
+    intro:
+      'Test management open-source self-hosted: el segundo producto de este portafolio. Unifica ejecución manual e ingest de CI en un catálogo de casos versionado, con triage de fallos encima.',
+    openSource: 'Apache-2.0',
+    summary:
+      'Suitrun es mi TMS run-first. Escribes casos en el repositorio (pasos, carpetas, external_key estable para matching de CI), abres un run en la UI o empujas resultados desde GitHub Actions / suitrun-cli (JUnit y Playwright, con artifacts). Al cerrar el run, un worker agrupa fallos y registra flake; el triage lo decide un humano — sin auto-quarantine ni cambios de status. Incluye MCP para agentes, draft de casos con LLM local y ranking de casos para PRs (solo informe).',
+    highlights: [
+      'Catálogo versionado compartido entre manual y automatizado',
+      'Ingest CI (JUnit / Playwright) vía Action o CLI',
+      'Triage por clusters + flake stats; labels humanas',
+      'Stack Rust + React · OpenAPI · Docker Compose',
+    ],
+    repoCta: 'Repositorio en GitHub →',
+    codespacesCta: 'Probar en Codespaces',
+    stackAria: 'Stack de Suitrun',
   },
   gavelCase: {
     documentTitle: 'Gavel — Caso Test Constitution | Daniel Solis',

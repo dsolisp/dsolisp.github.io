@@ -9,9 +9,13 @@ const en: Messages = {
     menu: 'Menu',
     ciLab: 'CI Lab',
     gavel: 'Gavel',
+    suitrun: 'Suitrun',
     projects: 'Projects',
     about: 'About',
     architecture: 'Architecture',
+    resume: 'Resume',
+    linkedin: 'LinkedIn',
+    actionsAria: 'Contact and resume',
   },
   theme: {
     toDark: 'Dark',
@@ -75,6 +79,23 @@ const en: Messages = {
     bailiffSummary:
       'Planned sibling repo that runs the full QA workflow around the test code: manual and exploratory testing, writing test cases, troubleshooting in a live browser context, CI orchestration, bug reports, tickets, environments and credentials. The boundary rule: everything inside the test codebase belongs to Gavel; everything outside it belongs to Bailiff. Gavel judges the test code; Bailiff runs the courtroom around it.',
     bailiffDoc: 'Architecture doc →',
+  },
+  suitrun: {
+    title: 'Suitrun',
+    intro:
+      'Self-hosted open-source test management — the second product in this portfolio. Manual runs and CI results share one versioned case catalog, with failure triage on top.',
+    openSource: 'Apache-2.0',
+    summary:
+      'Suitrun is my run-first TMS. Write cases in the repository (steps, folders, stable external_key for CI matching), open a run in the UI, or push results from GitHub Actions / suitrun-cli (JUnit and Playwright, with artifacts). On close, a worker clusters failures and records flake; humans own triage — no auto-quarantine and no silent status changes. MCP for agents, local-LLM draft cases, and PR case ranking (report only) ship in the same product.',
+    highlights: [
+      'Versioned catalog shared by manual and automated work',
+      'CI ingest (JUnit / Playwright) via Action or CLI',
+      'Cluster triage + flake stats; human-owned labels',
+      'Rust + React stack · OpenAPI · Docker Compose',
+    ],
+    repoCta: 'GitHub repository →',
+    codespacesCta: 'Try in Codespaces',
+    stackAria: 'Suitrun stack',
   },
   gavelCase: {
     documentTitle: 'Gavel — Test Constitution case study | Daniel Solis',

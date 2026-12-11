@@ -309,6 +309,47 @@ a:hover {
   margin-left: auto;
 }
 
+.site-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-right: 0.15rem;
+}
+
+.site-nav-resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.32rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav-resume:hover {
+  border-color: var(--accent);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-nav-contact {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav-contact:hover {
+  color: var(--accent);
+}
+
 .lang-switch {
   display: flex;
   align-items: stretch;
@@ -1198,6 +1239,33 @@ a:hover {
   font-size: 0.93rem;
 }
 
+.suitrun-highlights {
+  list-style: none;
+  margin: 1.1rem 0 1.25rem;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.suitrun-highlights li {
+  position: relative;
+  padding-left: 1.05rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.suitrun-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 .spotlight-links {
   display: flex;
   gap: 0.6rem;
@@ -1365,6 +1433,19 @@ a:hover {
 
   .site-nav-chrome {
     margin-left: 0.5rem;
+  }
+
+  .site-nav-actions {
+    gap: 0.35rem;
+  }
+
+  .site-nav-contact {
+    display: none;
+  }
+
+  .site-nav-resume {
+    padding: 0.28rem 0.55rem;
+    font-size: 0.72rem;
   }
 
   .theme-toggle {

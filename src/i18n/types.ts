@@ -13,9 +13,13 @@ export interface Messages {
     menu: string
     ciLab: string
     gavel: string
+    suitrun: string
     projects: string
     about: string
     architecture: string
+    resume: string
+    linkedin: string
+    actionsAria: string
   }
   theme: {
     toDark: string
@@ -68,6 +72,16 @@ export interface Messages {
     bailiffStatus: string
     bailiffSummary: string
     bailiffDoc: string
+  }
+  suitrun: {
+    title: string
+    intro: string
+    openSource: string
+    summary: string
+    highlights: string[]
+    repoCta: string
+    codespacesCta: string
+    stackAria: string
   }
   gavelCase: {
     documentTitle: string
