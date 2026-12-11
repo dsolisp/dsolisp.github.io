@@ -23,22 +23,25 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Light = cool reading mode for hiring, not Night City cosplay.
+   Dark keeps the yellow-on-charcoal brand; light uses steel paper +
+   deep amber (WCAG) so CTAs stay clear without a cream wash. */
 [data-theme='light'] {
   --bg: #eef2f6;
   --bg-alt: #e4eaf1;
-  --panel: rgba(255, 255, 255, 0.9);
+  --panel: rgba(255, 255, 255, 0.94);
   --panel-strong: #ffffff;
-  --text: #10151d;
-  --text-muted: #5a6a7d;
-  --border: rgba(16, 21, 29, 0.12);
-  --accent: #8a6508;
-  --accent-soft: rgba(138, 101, 8, 0.1);
+  --text: #0c1118;
+  --text-muted: #4a5a6d;
+  --border: rgba(16, 21, 29, 0.14);
+  --accent: #6e5309;
+  --accent-soft: rgba(110, 83, 9, 0.1);
   --accent-ink: #ffffff;
   --pass: #0f8f66;
   --pass-bg: rgba(15, 143, 102, 0.1);
-  --running: #8a6508;
-  --running-bg: rgba(138, 101, 8, 0.12);
-  --neutral-bg: rgba(16, 21, 29, 0.04);
+  --running: #6e5309;
+  --running-bg: rgba(110, 83, 9, 0.12);
+  --neutral-bg: rgba(16, 21, 29, 0.045);
   --shadow: 0 16px 36px rgba(16, 21, 29, 0.08);
 }
 
@@ -74,8 +77,8 @@ body::before {
 
 [data-theme='light'] body::before {
   background:
-    radial-gradient(900px 520px at 10% -10%, rgba(138, 101, 8, 0.06), transparent 55%),
-    radial-gradient(780px 460px at 90% 0%, rgba(56, 120, 200, 0.1), transparent 58%),
+    radial-gradient(900px 520px at 10% -10%, rgba(56, 120, 200, 0.07), transparent 55%),
+    radial-gradient(780px 460px at 90% 0%, rgba(56, 120, 200, 0.09), transparent 58%),
     linear-gradient(180deg, #eef2f6 0%, #e8edf3 50%, #eef2f6 100%);
 }
 
@@ -212,7 +215,8 @@ a:hover {
 }
 
 [data-theme='light'] .site-nav {
-  background: rgba(238, 242, 246, 0.82);
+  background: rgba(238, 242, 246, 0.9);
+  border-bottom-color: rgba(16, 21, 29, 0.1);
 }
 
 .site-nav-inner {
@@ -453,8 +457,8 @@ a:hover {
 
 [data-theme='light'] .hero-atmosphere {
   background:
-    radial-gradient(ellipse 70% 65% at 82% 42%, rgba(138, 101, 8, 0.1), transparent 64%),
-    radial-gradient(ellipse 48% 42% at 8% 78%, rgba(56, 120, 200, 0.12), transparent 58%),
+    radial-gradient(ellipse 70% 65% at 82% 42%, rgba(56, 120, 200, 0.1), transparent 64%),
+    radial-gradient(ellipse 48% 42% at 8% 78%, rgba(56, 120, 200, 0.08), transparent 58%),
     linear-gradient(180deg, transparent 52%, var(--bg) 100%);
 }
 
@@ -678,6 +682,10 @@ a:hover {
   margin: 0 0 0.85rem;
   color: var(--text);
   letter-spacing: -0.025em;
+}
+
+/* Night City signal on the title line; keep the personal name readable for hiring */
+[data-theme='dark'] .brand {
   text-transform: uppercase;
 }
 
@@ -759,8 +767,19 @@ a:hover {
 }
 
 [data-theme='light'] .btn-primary:hover {
-  filter: brightness(0.94);
+  filter: brightness(1.08);
   background: var(--accent);
+  color: var(--accent-ink);
+}
+
+[data-theme='light'] .site-nav-resume {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: transparent;
+}
+
+[data-theme='light'] .site-nav-resume:hover {
+  filter: brightness(1.08);
   color: var(--accent-ink);
 }
 
