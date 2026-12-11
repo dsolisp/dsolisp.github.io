@@ -24,22 +24,22 @@
 }
 
 [data-theme='light'] {
-  --bg: #f3f1ec;
-  --bg-alt: #ebe7e0;
-  --panel: rgba(255, 255, 255, 0.88);
+  --bg: #eef2f6;
+  --bg-alt: #e4eaf1;
+  --panel: rgba(255, 255, 255, 0.9);
   --panel-strong: #ffffff;
-  --text: #14120e;
-  --text-muted: #5c5648;
-  --border: rgba(20, 18, 14, 0.12);
-  --accent: #9a7209;
-  --accent-soft: rgba(154, 114, 9, 0.1);
+  --text: #10151d;
+  --text-muted: #5a6a7d;
+  --border: rgba(16, 21, 29, 0.12);
+  --accent: #8a6508;
+  --accent-soft: rgba(138, 101, 8, 0.1);
   --accent-ink: #ffffff;
   --pass: #0f8f66;
   --pass-bg: rgba(15, 143, 102, 0.1);
-  --running: #9a7209;
-  --running-bg: rgba(154, 114, 9, 0.12);
-  --neutral-bg: rgba(20, 18, 14, 0.04);
-  --shadow: 0 16px 36px rgba(20, 18, 14, 0.08);
+  --running: #8a6508;
+  --running-bg: rgba(138, 101, 8, 0.12);
+  --neutral-bg: rgba(16, 21, 29, 0.04);
+  --shadow: 0 16px 36px rgba(16, 21, 29, 0.08);
 }
 
 * {
@@ -74,9 +74,9 @@ body::before {
 
 [data-theme='light'] body::before {
   background:
-    radial-gradient(900px 520px at 10% -10%, rgba(154, 114, 9, 0.08), transparent 55%),
-    radial-gradient(780px 460px at 90% 0%, rgba(56, 120, 200, 0.06), transparent 58%),
-    linear-gradient(180deg, #f3f1ec 0%, #ebe7e0 50%, #f3f1ec 100%);
+    radial-gradient(900px 520px at 10% -10%, rgba(138, 101, 8, 0.06), transparent 55%),
+    radial-gradient(780px 460px at 90% 0%, rgba(56, 120, 200, 0.1), transparent 58%),
+    linear-gradient(180deg, #eef2f6 0%, #e8edf3 50%, #eef2f6 100%);
 }
 
 body::after {
@@ -101,10 +101,10 @@ body::after {
 }
 
 [data-theme='light'] body::after {
-  opacity: 0.35;
+  opacity: 0.4;
   background-image:
-    linear-gradient(rgba(20, 18, 14, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(20, 18, 14, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(90, 120, 160, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(90, 120, 160, 0.05) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -453,8 +453,8 @@ a:hover {
 
 [data-theme='light'] .hero-atmosphere {
   background:
-    radial-gradient(ellipse 70% 65% at 82% 42%, rgba(154, 114, 9, 0.14), transparent 64%),
-    radial-gradient(ellipse 48% 42% at 8% 78%, rgba(56, 120, 200, 0.08), transparent 58%),
+    radial-gradient(ellipse 70% 65% at 82% 42%, rgba(138, 101, 8, 0.1), transparent 64%),
+    radial-gradient(ellipse 48% 42% at 8% 78%, rgba(56, 120, 200, 0.12), transparent 58%),
     linear-gradient(180deg, transparent 52%, var(--bg) 100%);
 }
 
@@ -501,18 +501,18 @@ a:hover {
 }
 
 [data-theme='light'] .hero-orbit--outer {
-  stroke: color-mix(in srgb, var(--accent) 85%, #14120e);
+  stroke: color-mix(in srgb, var(--accent) 85%, #10151d);
   stroke-opacity: 0.85;
   stroke-width: 2.75;
 }
 
 [data-theme='light'] .hero-orbit--mid {
-  stroke: color-mix(in srgb, var(--accent) 75%, #14120e);
+  stroke: color-mix(in srgb, var(--accent) 75%, #10151d);
   stroke-opacity: 0.7;
 }
 
 [data-theme='light'] .hero-orbit--inner {
-  stroke: color-mix(in srgb, var(--accent) 55%, #14120e);
+  stroke: color-mix(in srgb, var(--accent) 55%, #10151d);
   stroke-opacity: 0.55;
 }
 
@@ -598,7 +598,7 @@ a:hover {
 
 [data-theme='light'] .hero-cli-chrome,
 [data-theme='light'] .hero-cli-body {
-  background: color-mix(in srgb, #ffffff 86%, #ebe4d0);
+  background: color-mix(in srgb, #ffffff 88%, #d7e0ea);
 }
 
 .hero-cli-body code {
@@ -747,7 +747,7 @@ a:hover {
 
 [data-theme='light'] .btn {
   background: #fff;
-  border-color: rgba(20, 18, 14, 0.16);
+  border-color: rgba(16, 21, 29, 0.16);
   color: var(--text);
 }
 
