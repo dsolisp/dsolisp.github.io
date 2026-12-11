@@ -1,3 +1,4 @@
+import { profile } from '../config.ts'
 import { useLocale } from '../i18n/LocaleContext.tsx'
 import LangToggle from './LangToggle.tsx'
 import ThemeToggle from './ThemeToggle.tsx'
@@ -7,6 +8,7 @@ export default function SiteNav() {
   const links = [
     { href: '/#ci-lab', label: t.nav.ciLab },
     { href: '/gavel/', label: t.nav.gavel },
+    { href: '/#suitrun', label: t.nav.suitrun },
     { href: '/#projects', label: t.nav.projects },
     { href: '/#about', label: t.nav.about },
   ]
@@ -32,9 +34,37 @@ export default function SiteNav() {
                 <a href={l.href}>{l.label}</a>
               </li>
             ))}
+            <li>
+              <a href={profile.resumeUrl} target="_blank" rel="noreferrer">
+                {t.nav.resume}
+              </a>
+            </li>
+            <li>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer">
+                {t.nav.linkedin}
+              </a>
+            </li>
           </ul>
         </details>
         <div className="site-nav-chrome">
+          <div className="site-nav-actions" aria-label={t.nav.actionsAria}>
+            <a
+              className="site-nav-resume"
+              href={profile.resumeUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {t.nav.resume}
+            </a>
+            <a
+              className="site-nav-contact"
+              href={profile.linkedin}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {t.nav.linkedin}
+            </a>
+          </div>
           <LangToggle />
           <ThemeToggle />
         </div>
