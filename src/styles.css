@@ -985,20 +985,69 @@ a:hover {
   display: grid;
   gap: 0.75rem;
   max-width: none;
+  align-items: stretch;
+}
+
+.arch-flow-compact .arch-node {
+  min-width: 0;
 }
 
 .arch-flow-compact .arch-node-inner {
-  padding: 0.95rem 1.1rem;
+  height: 100%;
+  padding: 0.95rem 1rem;
+  overflow: visible;
+}
+
+.arch-flow-compact .arch-node-header {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  margin-bottom: 0.65rem;
+}
+
+.arch-flow-compact .arch-step {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.arch-flow-compact h3 {
+  font-size: 0.92rem;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .arch-flow-compact .arch-desc {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  display: block;
+  overflow: visible;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin: 0 0 0.7rem;
 }
 
-@media (min-width: 900px) {
+.arch-flow-compact .arch-parallel {
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+  margin: 0 0 0.65rem;
+}
+
+.arch-flow-compact .arch-lane {
+  font-size: 0.72rem;
+  padding: 0.28rem 0.4rem;
+}
+
+.arch-flow-compact .tag-list li {
+  font-size: 0.68rem;
+  padding: 0.12rem 0.45rem;
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+  .arch-flow-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
   .arch-flow-compact {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
