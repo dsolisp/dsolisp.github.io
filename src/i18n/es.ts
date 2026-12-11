@@ -245,6 +245,15 @@ const es: Messages = {
     noteBefore: 'Sitio estático (React + Vite) en GitHub Pages · datos en vivo de la API REST de GitHub ·',
     source: 'código',
   },
+  cyberEgg: {
+    hintTitle: 'Never fade away',
+    hint: 'Las calles recuerdan el código Konami — o escribí samurai.',
+    kicker: 'Netrunner uplink · encrypted',
+    title: 'Wake up, samurai.',
+    line: 'Tenemos quality gates que imponer.',
+    tag: 'One test. One verdict. Move on.',
+    close: 'Jack out',
+  },
 }
 
 export default es

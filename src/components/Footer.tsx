@@ -1,5 +1,6 @@
 import { architectureHref, profile } from '../config.ts'
 import { useLocale } from '../i18n/LocaleContext.tsx'
+import CyberEgg from './CyberEgg.tsx'
 
 export default function Footer() {
   const { t } = useLocale()
@@ -27,12 +28,15 @@ export default function Footer() {
             {t.footer.dashboard}
           </a>
         </nav>
-        <p className="footer-note">
-          {t.footer.noteBefore}{' '}
-          <a href={`${profile.github}/dsolisp.github.io`} target="_blank" rel="noreferrer">
-            {t.footer.source}
-          </a>
-        </p>
+        <div className="footer-note-row">
+          <p className="footer-note">
+            {t.footer.noteBefore}{' '}
+            <a href={`${profile.github}/dsolisp.github.io`} target="_blank" rel="noreferrer">
+              {t.footer.source}
+            </a>
+          </p>
+          <CyberEgg />
+        </div>
       </div>
     </footer>
   )
